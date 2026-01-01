@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sunrise Hospital - Book Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <img src="logo.jpg" alt="Sunrise Hospital Logo">
+    <h1>Sunrise Hospital</h1>
+    <p>123 Health Street, Wellness City, Country</p>
+    <p>Book Your Appointment</p>
+    <button onclick="logout()" style="margin-top:5px;">Logout</button>
+</header>
+
+<div class="container">
+    <h3>Book an Appointment</h3>
+    <input type="text" value="" id="name" placeholder="Name" disabled>
+    <input type="email" value="" id="email" placeholder="Email" disabled>
+    <input type="tel" id="contact" placeholder="Contact Number">
+    <input type="number" id="age" placeholder="Age">
+    <select id="gender">
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+    <select id="doctor">
+        <option value="">Select Doctor</option>
+        <option>Dr. Smith (Cardiology)</option>
+        <option>Dr. Kumar (Neurology)</option>
+        <option>Dr. Riya (Pediatrics)</option>
+        <option>Dr. Anita (Dermatology)</option>
+    </select>
+    <input type="date" id="date">
+    <select id="slot">
+        <option value="">Select Time Slot</option>
+        <option>10:00 - 10:30</option>
+        <option>10:30 - 11:00</option>
+        <option>11:00 - 11:30</option>
+        <option>11:30 - 12:00</option>
+        <option>12:00 - 12:30</option>
+        <option>12:30 - 01:00</option>
+    </select>
+    <textarea id="reason" placeholder="Reason for Appointment" rows="2"></textarea>
+    <div class="two-buttons">
+        <button onclick="bookAppointment()">Book Appointment</button>
+        <button onclick="window.location.href='appointments.html'">Show Appointments</button>
+    </div>
+    <button onclick="window.location.href='feedback.html'">Give Feedback</button>
+    <button onclick="window.location.href='doctor-profile.html'">Doctor Profiles</button>
+</div>
+
+<script src="script.js"></script>
+<script>
+    // Fill patient info automatically
+    const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+    if(currentUser){
+        document.getElementById("name").value = currentUser.name;
+        document.getElementById("email").value = currentUser.email;
+    } else {
+        window.location.href="login.html";
+    }
+</script>
+</body>
+</html>

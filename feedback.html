@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient Feedback | Sunrise Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <img src="logo.jpg" class="logo" alt="Sunrise Hospital Logo">
+        <div>
+            <h1>Sunrise Hospital</h1>
+            <p>123 Health Street, Chennai – 600001</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>Patient Feedback</h2>
+
+        <select id="doctor">
+            <option value="">Select Doctor</option>
+            <option>Dr. Smith (Cardiology)</option>
+            <option>Dr. Kumar (Neurology)</option>
+            <option>Dr. Riya (Pediatrics)</option>
+            <option>Dr. Anita (Dermatology)</option>
+        </select>
+
+        <select id="rating">
+            <option value="">Select Rating</option>
+            <option>⭐⭐⭐⭐⭐ (Excellent)</option>
+            <option>⭐⭐⭐⭐ (Good)</option>
+            <option>⭐⭐⭐ (Average)</option>
+            <option>⭐⭐ (Poor)</option>
+            <option>⭐ (Very Poor)</option>
+        </select>
+
+        <textarea id="message" placeholder="Write your feedback here..." rows="4"></textarea>
+
+        <button onclick="submitFeedback()">Submit Feedback</button>
+        <button onclick="window.location.href='index.html'">Back to Booking</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

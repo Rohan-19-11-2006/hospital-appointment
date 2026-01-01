@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointments | Sunrise Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadAppointments()">
+
+<header class="header">
+    <img src="logo.jpg" class="logo">
+    <div>
+        <h1>Sunrise Hospital</h1>
+        <p>123 Health Street, Chennai – 600001</p>
+    </div>
+</header>
+
+<div class="container">
+    <h2>Booked Appointments</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Patient</th>
+                <th>Doctor</th>
+                <th>Date</th>
+                <th>Slot</th>
+                <th>Reason</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="appointmentTable">
+            <!-- DATA LOADS HERE -->
+        </tbody>
+    </table>
+
+    <button onclick="window.location.href='index.html'">
+        Back to Booking
+    </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
